@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>重庆天气预报</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>重庆天气预报</h1>
+        </header>
+        
+        <div id="loading" class="loading">正在加载天气数据...</div>
+        <div id="error" class="error" style="display: none;"></div>
+        
+        <div id="weather-content" style="display: none;">
+            <div class="current-weather">
+                <h2>当前天气</h2>
+                <div class="city-name">重庆</div>
+                <div class="weather-main">
+                    <div class="temperature" id="current-temp">--°C</div>
+                    <div class="weather-icon" id="weather-icon"></div>
+                </div>
+                <div class="weather-description" id="weather-desc">--</div>
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <span class="label">体感温度:</span>
+                        <span id="feels-like">--°C</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">湿度:</span>
+                        <span id="humidity">--%</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">风速:</span>
+                        <span id="wind-speed">-- m/s</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">气压:</span>
+                        <span id="pressure">-- hPa</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="forecast">
+                <h2>未来天气预报</h2>
+                <div id="forecast-container" class="forecast-container">
+                    <!-- Forecast items will be inserted here -->
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
